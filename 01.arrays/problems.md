@@ -122,17 +122,3 @@ prices = [7, 1, 5, 3, 6, 4];
 **Explanation:** Buy at 1 and sell at 6. Maximum profit = 6 - 1 = 5.
 
 ---
-
-## Progress Tracker
-
-- [x] 1. Two Sum
-- [x] 2. Find Missing Number
-- [x] 3. Find Duplicate Number
-- [x] 4. Second Largest Element
-- [x] 5. Move Zeroes
-- [x] 6. Maximum Subarray Sum
-- [x] 7. Best Time to Buy and Sell Stock
-
-**Category completed: Arrays (7/7)**
-
-**Next category: Strings (Problems 8–13).**

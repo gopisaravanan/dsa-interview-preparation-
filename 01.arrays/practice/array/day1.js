@@ -95,3 +95,39 @@ const moveZero = (nums) => {
 };
 
 console.log(moveZero(nums));
+
+// best time to buy and sell stock
+
+const prices = [7, 1, 5, 3, 6, 4];
+
+const maxProfit = (prices) => {
+  let minIndex = 0;
+  let maxProfit = 0;
+
+  for (let i = 0; i < prices.length; i++) {
+    if (prices[i] - prices[minIndex] > maxProfit) {
+      maxProfit = prices[i] - prices[minIndex];
+    } else if (prices[i] < prices[minIndex]) {
+      minIndex = i;
+    }
+  }
+  return maxProfit;
+};
+console.log(maxProfit(prices));
+
+// kadenes algorithm - maximum subarray
+
+const nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4];
+
+const maxSubArray = (nums) => {
+  let current = nums[0];
+  let max = nums[0];
+  for (let i = 1; i < nums.length; i++) {
+    current = Math.max(current + nums[i], nums[i]);
+    max = Math.max(current, max);
+  }
+
+  return max;
+};
+
+console.log(maxSubArray(nums));
