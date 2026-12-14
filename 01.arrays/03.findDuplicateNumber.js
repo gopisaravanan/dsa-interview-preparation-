@@ -1,12 +1,3 @@
-// Problem 3: Find Duplicate Number
-
-let nums = [1, 3, 4, 2, 2];
-
-const findDuplicateNumber = (nums) => {
-  let map = new Map();
-};
-console.log(findDuplicateNumber(nums));
-
 // optimized approch
 
 // Problem 3: Find Duplicate Number
