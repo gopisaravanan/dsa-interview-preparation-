@@ -53,3 +53,45 @@ const findDuplicates = (nums) => {
 };
 
 console.log(findDuplicates(nums));
+
+//  second largest
+
+const nums = [10, 5, 20, 8, 20];
+
+const findSecondLargest = (nums) => {
+  let largest = -Infinity;
+  let secondLargest = -Infinity;
+
+  for (let i = 0; i < nums.length; i++) {
+    if (nums[i] > largest) {
+      secondLargest = largest;
+      largest = nums[i];
+    } else if (nums[i] > secondLargest && nums[i] < largest) {
+      secondLargest = nums[i];
+    }
+  }
+
+  return secondLargest === -Infinity ? null : secondLargest;
+};
+
+console.log(findSecondLargest(nums));
+
+// move zero
+
+const nums = [0, 1, 0, 3, 12];
+
+const moveZero = (nums) => {
+  let x = 0;
+  let temp;
+  for (let i = 0; i < nums.length; i++) {
+    if (nums[i] !== 0) {
+      temp = nums[x];
+      nums[x] = nums[i];
+      nums[i] = temp;
+      x++;
+    }
+  }
+  return nums;
+};
+
+console.log(moveZero(nums));
