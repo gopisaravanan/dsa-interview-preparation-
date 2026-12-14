@@ -35,3 +35,21 @@ const findMissingNum = (nums) => {
 };
 
 console.log(findMissingNum(nums));
+
+// find duplicates
+
+const nums = [1, 3, 4, 2, 2];
+
+const findDuplicates = (nums) => {
+  const map = new Map();
+
+  for (let i = 0; i < nums.length; i++) {
+    if (map.has(nums[i])) {
+      return nums[i];
+    }
+
+    map.set(nums[i], i);
+  }
+};
+
+console.log(findDuplicates(nums));
