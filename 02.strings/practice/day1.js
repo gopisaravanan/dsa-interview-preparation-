@@ -1,0 +1,17 @@
+// reverse string
+
+const reverseStr = (str) => {
+  const chars = str.split('');
+  let p1 = 0;
+  let p2 = chars.length - 1;
+  let temp;
+
+  while (p1 < p2) {
+    temp = chars[p1];
+    p1 = chars[p2];
+    p2 = temp;
+  }
+  return chars.join('');
+};
+
+console.log(reverseStr(str));
