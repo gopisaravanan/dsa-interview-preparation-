@@ -10,6 +10,9 @@ const reverseStr = (str) => {
     temp = chars[p1];
     p1 = chars[p2];
     p2 = temp;
+
+    p1++;
+    p2--;
   }
   return chars.join('');
 };
