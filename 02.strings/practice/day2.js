@@ -18,3 +18,27 @@ const reverseStr = (str) => {
 };
 
 console.log(reverseStr('hello'));
+
+// is palindrome
+
+const str = 'madam';
+
+const isPalindrome = (str) => {
+  let char = str.split('');
+  let p1 = 0;
+  let p2 = char.length - 1;
+
+  while (p1 < p2) {
+    console.log(char[p1]);
+    if (char[p1] !== char[p2]) {
+      return false;
+    }
+
+    p1++;
+    p2--;
+  }
+
+  return true;
+};
+
+console.log(isPalindrome(str));
