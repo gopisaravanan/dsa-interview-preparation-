@@ -85,3 +85,27 @@ const lengthOfLongestSubstring = (str) => {
 };
 
 console.log(lengthOfLongestSubstring('abcabcbb')); // 3
+
+// reverse words
+
+const str = 'the sky is blue';
+
+const reverseWors = (str) => {
+  let text = str.split(' ');
+  let p1 = 0;
+  let p2 = text.length - 1;
+  let temp;
+
+  while (p1 < p2) {
+    temp = text[p1];
+    text[p1] = text[p2];
+    text[p2] = temp;
+
+    p1++;
+    p2--;
+  }
+
+  return text.join(' ');
+};
+
+console.log(reverseWors(str));
